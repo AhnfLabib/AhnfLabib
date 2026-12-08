@@ -81,35 +81,38 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AhnfLabib/Q."><img src="https://ahnaflabib.com/assets/Q.png" alt="Q. app screenshot" width="100%" /></a>
-      <h4><a href="https://github.com/AhnfLabib/Q.">Q.</a></h4>
-      <p>A personal quote library with auth, smart search, daily inspiration and sharing.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Brevo</code></p>
+      <a href="https://sylva-indiana.ai.studio/"><img src="assets/projects/sylva-indiana.jpg" alt="Sylva Indiana: a canopy map of Indiana's 92 counties with a county detail panel" width="100%" /></a>
+      <h3><a href="https://github.com/AhnfLabib/sylva-indiana">🌳 Sylva Indiana</a></h3>
+      <p>An atlas of Indiana's tree canopy and the fungal networks beneath it. Zoom from the whole state down to a county, its tree network and a 30×30 m micro-plot, then stress-test forest resilience with drought and mesophication sliders.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>D3</code> <code>Gemini API</code> <code>Tailwind</code></p>
+      <p><a href="https://sylva-indiana.ai.studio/"><img src="https://img.shields.io/badge/Live_demo-Open_the_atlas-e0522f?style=for-the-badge&labelColor=0e0d0b" alt="Live demo: open the atlas" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AhnfLabib/Anomaly-Detection-ML"><img src="https://ahnaflabib.com/assets/Iot.png" alt="IoT Anomaly Detection screenshot" width="100%" /></a>
-      <h4><a href="https://github.com/AhnfLabib/Anomaly-Detection-ML">IoT Anomaly Detection</a></h4>
-      <p>K-means clustering that flags anomalies in IoT networks with 94% accuracy.</p>
-      <p><code>Python</code> <code>ML</code> <code>IoT</code></p>
+      <a href="https://campus-canopy.vercel.app/"><img src="assets/projects/campus-canopy.jpg" alt="Campus Canopy: a map of DePauw's campus with tree counts per zone and filters for size and origin" width="100%" /></a>
+      <h3><a href="https://github.com/AhnfLabib/campus-canopy">🗺️ Campus Canopy</a></h3>
+      <p>An interactive map of DePauw's 2021 campus canopy survey: 658 GPS-located trees across 13 zones and 81 species. Switch between zone and tree views, and filter by size and by native or non-native.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Leaflet</code> <code>Tailwind</code></p>
+      <p><a href="https://campus-canopy.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-Open_the_map-e0522f?style=for-the-badge&labelColor=0e0d0b" alt="Live demo: open the map" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AhnfLabib/NexEvent"><img src="https://ahnaflabib.com/assets/nexevent.png" alt="NexEvent screenshot" width="100%" /></a>
-      <h4><a href="https://github.com/AhnfLabib/NexEvent">NexEvent</a></h4>
-      <p>Event management with auth, task tracking and expenses.</p>
-      <p><code>Vue.js</code> <code>Vuetify</code> <code>Firebase</code></p>
+      <a href="https://github.com/AhnfLabib/pockets"><img src="assets/projects/pockets.jpg" alt="Pockets: a cartoon raccoon on a browser page with a 'Mine in 3…' countdown card" width="100%" /></a>
+      <h3><a href="https://github.com/AhnfLabib/pockets">🦝 Pockets</a></h3>
+      <p>A Chrome extension with a raccoon who steals your stale tabs. He climbs onto the page, counts down "Mine in 5…" and bolts with the tab unless you keep it. In work mode he goes after distracting tabs too.</p>
+      <p><code>TypeScript</code> <code>Chrome Extension</code> <code>Vitest</code> <code>Playwright</code></p>
+      <p><a href="https://chromewebstore.google.com/detail/pockets-the-tab-stealing/hdieeeidkhiocfjkkjdnaogeecglpiof"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-e0522f?style=for-the-badge&logo=googlechrome&logoColor=f3eee4&labelColor=0e0d0b" alt="Install from the Chrome Web Store" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AhnfLabib/Page-Friend"><img src="https://ahnaflabib.com/assets/page-friend.png" alt="Page Friend screenshot" width="100%" /></a>
-      <h4><a href="https://github.com/AhnfLabib/Page-Friend">Page Friend</a></h4>
-      <p>A free, open library portal where students browse and request books.</p>
-      <p><code>Vue.js</code> <code>Pinia</code> <code>REST API</code></p>
+      <a href="https://github.com/AhnfLabib/sift."><img src="assets/projects/sift.jpg" alt="sift.: a budget dashboard with a ruled ledger, category budgets and a chat for logging expenses" width="100%" /></a>
+      <h3><a href="https://github.com/AhnfLabib/sift.">📒 sift.</a></h3>
+      <p>A personal finance app that looks like a ledger. Log an expense in seconds from a form, the in-app chat or a WhatsApp text ("$14 chipotle"), with category budgets, bill reminders and export to Google Sheets.</p>
+      <p><code>Next.js</code> <code>Supabase</code> <code>Twilio</code> <code>Resend</code> <code>Vercel</code></p>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>More on <a href="https://ahnaflabib.com/">ahnaflabib.com</a>: <a href="https://github.com/AhnfLabib/SimplePlayer">SimplePlayer</a> (Swift) · <a href="https://github.com/AhnfLabib/Weather-Buddy">Weather Buddy</a> (Node.js) · <a href="https://github.com/AhnfLabib/To-do-list">To-Do List Manager</a> (Java)</sub></p>
+<p align="center"><sub>Earlier work on <a href="https://ahnaflabib.com/">ahnaflabib.com</a>: <a href="https://github.com/AhnfLabib/Q.">Q.</a> · <a href="https://github.com/AhnfLabib/Anomaly-Detection-ML">IoT Anomaly Detection</a> · <a href="https://github.com/AhnfLabib/NexEvent">NexEvent</a> · <a href="https://github.com/AhnfLabib/Page-Friend">Page Friend</a> · <a href="https://github.com/AhnfLabib/SimplePlayer">SimplePlayer</a></sub></p>
 
 ---
 
